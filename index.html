@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paul El Khoury — Live demos</title>
+  <meta name="description" content="Public, always-on demos of web products by Paul El Khoury. Send these links to clients." />
+  <meta property="og:title" content="Paul El Khoury — Live demos" />
+  <meta property="og:description" content="Open any project in the browser. No install. No login required to browse." />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://popo1-9.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0e1014;
+      --bg-2: #161a21;
+      --ink: #f4f1ea;
+      --muted: #9aa3b2;
+      --line: rgba(244, 241, 234, 0.1);
+      --gold: #d4a82b;
+      --card: #1b2029;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--ink); }
+    body {
+      font-family: Outfit, system-ui, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 72px; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { font-weight: 600; letter-spacing: 0.04em; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    h1 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-weight: 650;
+      line-height: 1.05;
+      margin: 36px 0 12px;
+      max-width: 16ch;
+    }
+    .lede { color: var(--muted); max-width: 42rem; font-size: 1.05rem; }
+    .count {
+      display: inline-block;
+      margin-top: 18px;
+      color: var(--gold);
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-top: 36px;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      min-height: 240px;
+    }
+    .kicker {
+      color: var(--gold);
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin: 0 0 8px;
+    }
+    h2 { font-family: Fraunces, Georgia, serif; font-size: 1.45rem; margin: 0 0 8px; }
+    p { margin: 0 0 16px; color: var(--muted); flex: 1; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 9px 14px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      border: 1px solid var(--line);
+    }
+    .btn.primary { background: var(--gold); color: #16120a; border-color: var(--gold); }
+    .btn.ghost:hover { border-color: var(--gold); }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+    footer a { color: var(--ink); }
+    .note {
+      margin-top: 28px;
+      padding: 16px 18px;
+      border-left: 3px solid var(--gold);
+      background: var(--bg-2);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Paul El Khoury</div>
+      <div class="meta">Levallois-Perret · live demos</div>
+    </header>
+
+    <h1>Websites anyone can open.</h1>
+    <p class="lede">These are public URLs. Share them with clients — no GitHub account, no install. They stay online as long as the project is hosted.</p>
+    <div class="count">5 live sites ready to send</div>
+
+    <section class="grid">
+      <article>
+        <p class="kicker">SaaS · live</p>
+        <h2>DeclaMarket</h2>
+        <p>Sales tracker for French micro-entrepreneurs on Vinted, Leboncoin and Etsy. Receipt book, URSSAF prep, Stripe plans. Full working site.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://declamarket.vercel.app" target="_blank" rel="noopener">Open DeclaMarket</a>
+        </div>
+      </article>
+
+      <article>
+        <p class="kicker">B2B product · public preview</p>
+        <h2>ClipLab</h2>
+        <p>Private clipping platform for labels and clippers: challenges, uploads, approval, rewards. Public product page you can send today.</p>
+        <div class="actions">
+          <a class="btn primary" href="./cliplab/">Open ClipLab preview</a>
+        </div>
+      </article>
+
+      <article>
+        <p class="kicker">Tooling · live</p>
+        <h2>Agile Delivery Toolkit</h2>
+        <p>French PM / Scrum kit: kickoff, backlog, sprints, client syncs, risks. Browse, fill, download templates in the browser.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://popo1-9.github.io/agile-delivery-toolkit/" target="_blank" rel="noopener">Open toolkit</a>
+        </div>
+      </article>
+
+      <article>
+        <p class="kicker">Storefront · live</p>
+        <h2>LDES Shop</h2>
+        <p>Lab Dream Engine Studio gallery and shop: dream clips, wallpaper packs, commissions, Zora editions. Two identical live URLs.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://popo1-9.github.io/ldes-shop/" target="_blank" rel="noopener">Open shop</a>
+          <a class="btn ghost" href="https://ldes-studio.vercel.app" target="_blank" rel="noopener">Vercel mirror</a>
+        </div>
+      </article>
+
+      <article>
+        <p class="kicker">Game · live</p>
+        <h2>Tower Tap</h2>
+        <p>One-tap stacking PWA with a global leaderboard. Play in the browser, or the itch.io HTML5 build.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://tower-tap-pi.vercel.app" target="_blank" rel="noopener">Play Tower Tap</a>
+          <a class="btn ghost" href="https://polk-studios.itch.io/tower-tap" target="_blank" rel="noopener">itch.io</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="note">This page is hosted on GitHub Pages, so the index itself stays public. DeclaMarket, LDES (Vercel), and Tower Tap are already production websites. ClipLab’s <em>full</em> logged-in app (upload, challenges, rewards) needs a Vercel + Supabase deploy — the preview here is the public face you can share until that is live.</p>
+
+    <footer>
+      <a href="https://github.com/pOpO1-9">GitHub</a>
+      <a href="https://www.linkedin.com/in/paul-el-khoury-8b78081a9">LinkedIn</a>
+      <span>Send this page: https://popo1-9.github.io/</span>
+    </footer>
+  </div>
+</body>
+</html>

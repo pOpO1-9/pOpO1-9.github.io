@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClipLab — plateforme de clipping</title>
+  <meta name="description" content="ClipLab: labels lancent des challenges, clippeurs invités créent et suivent leurs récompenses." />
+  <meta property="og:title" content="ClipLab — plateforme de clipping" />
+  <meta property="og:description" content="Plateforme privée pour labels et clippeurs. Aperçu public." />
+  <link rel="canonical" href="https://popo1-9.github.io/cliplab/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --fg: #fafafa;
+      --muted: #949494;
+      --gold: #d4a82b;
+      --card: #121212;
+      --line: #242424;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--fg); }
+    body {
+      font-family: Inter, system-ui, sans-serif;
+      min-height: 100vh;
+      background:
+        radial-gradient(800px 400px at 50% -10%, rgba(212, 168, 43, 0.12), transparent 60%),
+        var(--bg);
+    }
+    a { color: inherit; }
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(10, 10, 10, 0.8);
+      backdrop-filter: blur(10px);
+    }
+    .bar {
+      max-width: 960px;
+      margin: 0 auto;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+    .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .logo svg { width: 36px; height: 36px; }
+    .logo-name { font-family: "Bebas Neue", sans-serif; font-size: 1.25rem; letter-spacing: 0.12em; }
+    .logo-sub { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+    .pill {
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      text-decoration: none;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 72px 20px 48px; text-align: center; }
+    .kicker {
+      font-family: "Bebas Neue", sans-serif;
+      color: var(--gold);
+      letter-spacing: 0.35em;
+      font-size: 0.95rem;
+    }
+    h1 {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(3rem, 9vw, 5.4rem);
+      line-height: 0.92;
+      margin: 12px 0 0;
+      font-weight: 400;
+    }
+    h1 span { color: var(--gold); display: block; }
+    .intro { color: var(--muted); max-width: 28rem; margin: 22px auto 0; }
+    .cta {
+      display: inline-block;
+      margin-top: 36px;
+      background: var(--gold);
+      color: #0d0b05;
+      text-decoration: none;
+      font-family: "Bebas Neue", sans-serif;
+      letter-spacing: 0.14em;
+      font-size: 1.15rem;
+      padding: 12px 28px;
+      border-radius: 8px;
+    }
+    .invite {
+      margin-top: 18px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .grid {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 8px 20px 72px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 18px;
+      text-align: left;
+    }
+    article h2 {
+      font-family: "Bebas Neue", sans-serif;
+      letter-spacing: 0.08em;
+      font-size: 1.25rem;
+      margin: 0 0 8px;
+      font-weight: 400;
+    }
+    article p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .links {
+      max-width: 960px;
+      margin: 0 auto 64px;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .ghost {
+      color: var(--fg);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 10px 16px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 0 20px 48px;
+    }
+    footer a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="./">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" stroke="#D4A82B" stroke-width="3"/>
+          <circle cx="32" cy="32" r="24" stroke="#D4A82B" stroke-width="1" opacity="0.35"/>
+          <text x="32" y="39" text-anchor="middle" fill="#D4A82B" font-family="Arial Black, Arial, sans-serif" font-size="16" font-weight="700">CL</text>
+        </svg>
+        <span>
+          <span class="logo-name">ClipLab</span><br />
+          <span class="logo-sub">Demo</span>
+        </span>
+      </a>
+      <a class="pill" href="https://popo1-9.github.io/">Toutes les démos</a>
+    </div>
+  </header>
+
+  <main>
+    <p class="kicker">ClipLab</p>
+    <h1>La plateforme<span>de clipping</span></h1>
+    <p class="intro">Labels et artistes lancent des challenges. Les clippeurs invités créent, publient et suivent leurs récompenses.</p>
+    <a class="cta" href="https://popo1-9.github.io/">Toutes les démos</a>
+    <p class="invite">Accès sur invitation uniquement · aperçu public</p>
+  </main>
+
+  <section class="grid">
+    <article>
+      <h2>Labels</h2>
+      <p>Upload audio / vidéo, créer un challenge, inviter des clippeurs, valider les créations.</p>
+    </article>
+    <article>
+      <h2>Clippeurs</h2>
+      <p>Ouvrir un challenge, télécharger la source, envoyer un MP4, suivre cashprize et CPM.</p>
+    </article>
+    <article>
+      <h2>Admin</h2>
+      <p>Inviter des comptes, importer un CSV de vues / likes, piloter les récompenses.</p>
+    </article>
+    <article>
+      <h2>Stack</h2>
+      <p>Next.js 14, TypeScript, Supabase (auth, Postgres, RLS, storage), Tailwind.</p>
+    </article>
+  </section>
+
+  <div class="links">
+    <a class="ghost" href="https://declamarket.vercel.app" target="_blank" rel="noopener">DeclaMarket live</a>
+    <a class="ghost" href="https://popo1-9.github.io/">Index des sites</a>
+  </div>
+
+  <footer>
+    Produit portfolio de <a href="https://github.com/pOpO1-9">Paul El Khoury</a>.
+    L’app complète (login, uploads, challenges) se lance en local via le README du repo.
+    Cette page GitHub Pages reste publique en permanence.
+  </footer>
+</body>
+</html>
